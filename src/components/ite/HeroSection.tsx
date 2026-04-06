@@ -79,7 +79,7 @@ export default function HeroSection({ onNavigate }: HeroSectionProps) {
             <Button
               size="lg"
               className="bg-[#D4AF37] text-[#0a1628] font-semibold px-8 py-6 text-base hover:bg-[#c4a030] rounded-lg shadow-lg shadow-[#D4AF37]/20 transition-all duration-300 hover:shadow-xl hover:shadow-[#D4AF37]/30 hover:scale-105"
-              onClick={() => alert('Booking functionality coming soon!')}
+              onClick={() => onNavigate('contact')}
             >
               Book Your Trip Now
             </Button>
